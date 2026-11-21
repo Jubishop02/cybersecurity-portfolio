@@ -13,21 +13,19 @@ Analyste SOC N1 / blue team : détection, analyse d'alertes, investigation et r�
 MITRE ATT&CK · Cyber Kill Chain
 
 ## Formations suivies
-- TryHackMe : Pre Security, Cyber Security 101 (parcours terminés), SOC Level 1 (en cours)
-- TryHackMe — Pre Security** (par examen) — mars 2026
-- TryHackMe — Cyber Security 101** (45h) — décembre 2025
-- ANSSI SecNumacadémie** — MOOC SSI complet (88-90%) — janvier 2026
-- ANSSI / Club EBIOS** — Introduction EBIOS Risk Manager — janvier 2026
-- Cisco Networking Academy** — Introduction to Cybersecurity — janvier 2026
-- IBM SkillsBuild** — Cybersecurity Fundamentals — janvier 2026
+- **TryHackMe — SOC Level 1** — en cours
+- **TryHackMe — Pre Security** (par examen) — mars 2026
+- **TryHackMe — Cyber Security 101** (45 h) — décembre 2025
+- **ANSSI SecNumacadémie** — MOOC SSI complet (88-90 %) — janvier 2026
+- **ANSSI / Club EBIOS** — Introduction EBIOS Risk Manager — janvier 2026
+- **Cisco Networking Academy** — Introduction to Cybersecurity — janvier 2026
+- **IBM SkillsBuild** — Cybersecurity Fundamentals — janvier 2026
 
 ## Certifications visées
 - CompTIA Security+
 - BTL1 (Blue Team Level 1, Security Blue Team)
 
 ## Contact
-
-- Email : [<gazeaux.julien@gmail.com>]
-- LinkedIn : <https://www.linkedin.com/in/julien-g-a000b399/>
-- GitHub : Vous êtes déjà ici !
+- E-mail : gazeaux.julien@gmail.com
+- LinkedIn : https://www.linkedin.com/in/julien-g-a000b399/
 
