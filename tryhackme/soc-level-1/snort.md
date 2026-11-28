@@ -1,4 +1,4 @@
-# Snort — TryHackMe SOC Level 1
+# Snort - TryHackMe SOC Level 1
 
 **Domaine** : détection d'intrusion réseau (NIDS / NIPS)
 **Outil** : Snort 2.9
