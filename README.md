@@ -15,6 +15,7 @@ Analyste SOC N1 / blue team : détection, analyse d'alertes, investigation et r�
 | Room | Thème | Write-up |
 |---|---|---|
 | Snort | Détection d'intrusion réseau (IDS/IPS), analyse PCAP, écriture de règles | [Lire](tryhackme/soc-level-1/snort.md) |
+| Snort Challenge - The Basics | Écriture de règles sur des cas concrets : HTTP, FTP, signatures de fichiers, MS17-010 | [Lire](tryhackme/soc-level-1/snort-challenge-the-basics.md) |
 
 ## Référentiels
 MITRE ATT&CK · Cyber Kill Chain
