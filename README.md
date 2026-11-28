@@ -9,6 +9,13 @@ Analyste SOC N1 / blue team : détection, analyse d'alertes, investigation et r�
 - **Lab Active Directory** : Windows Server 2019 (DC), 2 postes Windows 11, Wazuh (SIEM/EDR), GLPI, Kali (attaquant)
 - **Lab Splunk** : pfSense, Splunk, DC et poste client avec Sysmon + Universal Forwarder, jeu de données BOTS v1
 
+## Write-ups
+
+### TryHackMe — SOC Level 1
+| Room | Thème | Write-up |
+|---|---|---|
+| Snort | Détection d'intrusion réseau (IDS/IPS), analyse PCAP, écriture de règles | [Lire](tryhackme/soc-level-1/snort.md) |
+
 ## Référentiels
 MITRE ATT&CK · Cyber Kill Chain
 
